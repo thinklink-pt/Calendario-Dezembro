@@ -594,7 +594,12 @@ document.querySelectorAll('.car').forEach(initCar);
 // galerias do Facebook: lê fotos/<viatura>/01.jpg, 02.jpg, ...
 function probe(src){ return new Promise(r=>{ const im=new Image(); im.onload=()=>r(true); im.onerror=()=>r(false); im.src=src; }); }
 async function findPhotos(slug){
-  const out=[]; for(let k=1;k<=99;k++){ const s=`fotos/${slug}/${String(k).padStart(2,'0')}.jpg`; if(await probe(s)) out.push(s); else break; } return out;
+  const out=[]; const EXT=['jpg','jpeg','JPG','JPEG','png','PNG']; let ext=null;
+  for(let k=1;k<=99;k++){ const n=String(k).padStart(2,'0'); let found=null;
+    const order=ext?[ext,...EXT.filter(e=>e!==ext)]:EXT;
+    for(const e of order){ const s=`fotos/${slug}/${n}.${e}`; if(await probe(s)){ found=s; ext=e; break; } }
+    if(found) out.push(found); else break; }
+  return out;
 }
 async function loadGal(el){
   el.dataset.done=1; const slug=el.dataset.slug; const ph=await findPhotos(slug);
