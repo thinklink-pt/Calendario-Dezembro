@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ZS Camilo · Diagnóstico e Calendário Editorial · Dezembro 2026</title>
+<meta name="description" content="Diagnóstico digital e calendário editorial de dezembro, preparado pela Thinklink para a ZS Camilo.">
+<meta property="og:title" content="ZS Camilo · Diagnóstico e Calendário de Dezembro">
+<meta property="og:description" content="Preparado pela Thinklink">
+<meta property="og:image" content="img/apresentacao-1.jpg">
+<style>
+@font-face{font-family:'Poppins';src:url(fonts/poppins-light.woff2) format('woff2');font-weight:300;font-display:swap}
+@font-face{font-family:'Poppins';src:url(fonts/poppins-regular.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Poppins';src:url(fonts/poppins-medium.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Poppins';src:url(fonts/poppins-bold.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'Poppins';src:url(fonts/poppins-bold.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:'Poppins';src:url(fonts/poppins-bold.woff2) format('woff2');font-weight:800;font-display:swap}
+:root{
+  --coral:#F86C5F; --coral-d:#E2574A; --yellow:#F4DD8F; --yellow-l:#FBF1CF;
+  --ink:#231C1B; --ink2:#5B504E; --cream:#FFF9F0; --line:#EFE3D3; --white:#fff;
+  --fb:#1877F2; --top:58px; --bot:66px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:var(--cream);color:var(--ink);font-family:'Poppins',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{overflow:hidden}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+a{color:inherit}
+img,video{display:block;max-width:100%}
+
+/* ---------- barra superior ---------- */
+.top{position:fixed;top:0;left:0;right:0;height:var(--top);display:flex;align-items:center;gap:14px;padding:0 18px;z-index:30;background:var(--cream);border-bottom:1px solid var(--line)}
+.top .logo{height:20px;background:var(--coral);padding:6px 10px;border-radius:8px;box-sizing:content-box}
+.top .sec{font-size:13px;font-weight:500;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1}
+.top .menu{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;padding:8px 14px;border-radius:30px;background:var(--ink);color:var(--white)}
+.prog{position:fixed;top:var(--top);left:0;height:3px;background:var(--coral);z-index:31;transition:width .35s}
+
+/* ---------- palco ---------- */
+.stage{position:fixed;top:var(--top);bottom:var(--bot);left:0;right:0;overflow:hidden}
+.slide{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;opacity:0;visibility:hidden;transform:translateX(24px);transition:opacity .35s,transform .35s,visibility 0s .35s;-webkit-overflow-scrolling:touch}
+.slide.on{opacity:1;visibility:visible;transform:none;transition:opacity .35s,transform .35s}
+.slide.back{transform:translateX(-24px)}
+.wrap{max-width:1120px;margin:0 auto;padding:44px 28px 60px;min-height:100%;display:flex;flex-direction:column;justify-content:center}
+
+/* ---------- navegação inferior ---------- */
+.bot{position:fixed;bottom:0;left:0;right:0;height:var(--bot);display:flex;align-items:center;justify-content:space-between;padding:0 18px calc(env(safe-area-inset-bottom)) ;z-index:30;background:var(--cream);border-top:1px solid var(--line)}
+.nbtn{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;padding:10px 18px;border-radius:30px;border:1.5px solid var(--ink)}
+.nbtn.next{background:var(--coral);border-color:var(--coral);color:var(--white)}
+.nbtn:disabled{opacity:.25;cursor:default}
+.count{font-size:13px;color:var(--ink2);font-weight:500}
+
+/* ---------- tipografia ---------- */
+.kicker{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--coral);margin-bottom:14px}
+h1{font-size:clamp(34px,5.6vw,64px);line-height:1.05;font-weight:700;letter-spacing:-.02em}
+h2{font-size:clamp(28px,3.8vw,44px);line-height:1.12;font-weight:700;letter-spacing:-.015em;margin-bottom:22px}
+h3{font-size:18px;font-weight:600;margin-bottom:12px}
+p{font-size:16px;line-height:1.65;color:var(--ink2)}
+p+p{margin-top:12px}
+.lead{font-size:19px;line-height:1.6;color:var(--ink);max-width:820px}
+strong{color:var(--ink);font-weight:600}
+ul.pts{list-style:none;display:flex;flex-direction:column;gap:12px}
+ul.pts li{position:relative;padding-left:24px;font-size:15.5px;line-height:1.6;color:var(--ink2)}
+ul.pts li:before{content:"";position:absolute;left:0;top:9px;width:10px;height:10px;border-radius:50%;background:var(--coral)}
+ul.pts.good li:before{background:#4CB782}
+ul.pts li b{color:var(--ink);font-weight:600}
+
+/* ---------- blocos ---------- */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:26px}
+.card.y{background:var(--yellow-l);border-color:#F1E2AE}
+.card.c{background:var(--coral);border-color:var(--coral);color:var(--white)}
+.card.c p,.card.c h3{color:var(--white)}
+.card.dark{background:var(--ink);border-color:var(--ink)}
+.card.dark p,.card.dark h3,.card.dark li{color:#EADFDC}
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:24px}
+.stat{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:16px 22px;min-width:150px}
+.stat b{display:block;font-size:32px;font-weight:700;color:var(--coral);line-height:1.1}
+.stat span{font-size:13px;color:var(--ink2)}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:5px 11px;border-radius:30px;background:var(--yellow);color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.chip{font-size:14px;font-weight:600;padding:12px 18px;border-radius:14px;background:var(--white);border:1.5px solid var(--coral);color:var(--ink)}
+.quote{font-size:20px;font-weight:600;color:var(--ink);border-left:4px solid var(--coral);padding:4px 0 4px 18px;margin-top:22px}
+.note{font-size:14px;color:var(--ink2);background:var(--yellow-l);border-radius:14px;padding:14px 18px;margin-top:20px}
+.mt{margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-size:15px;font-weight:600;padding:14px 22px;border-radius:40px;background:var(--coral);color:var(--white);text-decoration:none;margin-top:20px}
+.btn:hover{background:var(--coral-d)}
+.btn.ghost{background:transparent;border:1.5px solid var(--ink);color:var(--ink)}
+
+/* ---------- capa e separadores ---------- */
+.cover{background:var(--coral)}
+.cover .wrap{color:var(--white)}
+.cover h1{color:var(--white);font-size:clamp(38px,6.4vw,78px)}
+.cover .tl{height:clamp(34px,6vw,64px);width:auto;align-self:flex-start;margin-bottom:38px}
+.cover .sub{font-size:clamp(17px,2vw,22px);color:var(--yellow);font-weight:500;margin-top:18px}
+.cover .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}
+.cover .meta span{border:1.5px solid rgba(255,255,255,.7);border-radius:30px;padding:8px 16px;font-size:14px;font-weight:500}
+.div{background:var(--ink)}
+.div .wrap{color:var(--white)}
+.div .n{font-size:clamp(90px,16vw,190px);font-weight:800;line-height:.9;color:var(--coral)}
+.div h1{color:var(--white);margin-top:10px}
+.div p{color:#CFC4C1;margin-top:16px;font-size:18px;max-width:620px}
+.idx{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:10px}
+.idx button{text-align:left;background:var(--white);border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;gap:18px;align-items:center;transition:transform .2s,border-color .2s}
+.idx button:hover{transform:translateY(-2px);border-color:var(--coral)}
+.idx .num{font-size:40px;font-weight:800;color:var(--coral);line-height:1}
+.idx .t{font-size:18px;font-weight:600}
+.idx .d{font-size:13px;color:var(--ink2);margin-top:2px}
+
+/* ---------- calendário geral ---------- */
+.cal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.day{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:10px 12px;min-height:96px;display:flex;flex-direction:column;gap:6px}
+.day .dh{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:2px}
+.day .dn{font-size:22px;font-weight:700}
+.day .dw{font-size:12px;color:var(--ink2);text-transform:uppercase;letter-spacing:.06em}
+.day.empty{background:transparent;border-style:dashed}
+.ev{display:flex;align-items:center;gap:7px;text-align:left;font-size:12.5px;font-weight:500;line-height:1.3;padding:7px 9px;border-radius:10px;background:var(--cream);border:1px solid var(--line);transition:border-color .2s,background .2s}
+.ev:hover{border-color:var(--coral);background:#FFF0EC}
+.ev i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--coral)}
+.ev.k-viatura i{background:#3D8BFD}.ev.k-reel i{background:#9B59D0}.ev.k-story i{background:#E8A33C}.ev.k-post i{background:var(--coral)}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--ink2);margin:-6px 0 18px}
+.legend span{display:flex;align-items:center;gap:7px}
+.legend i{width:9px;height:9px;border-radius:50%;display:inline-block}
+
+/* ---------- publicação ---------- */
+.post{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:start}
+.post .media{position:sticky;top:0}
+.phead{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.date{font-size:14px;font-weight:700;background:var(--ink);color:var(--white);border-radius:30px;padding:6px 14px}
+.net{font-size:12px;font-weight:700;padding:6px 12px;border-radius:30px;color:#fff}
+.net.fb{background:var(--fb)}
+.net.ig{background:linear-gradient(45deg,#F9A13B,#E1306C 55%,#8134AF)}
+.type{font-size:12px;font-weight:600;padding:6px 12px;border-radius:30px;background:var(--yellow)}
+.post h2{margin-bottom:10px}
+.post .spec{font-size:15px;color:var(--ink2);margin-bottom:18px}
+.copy{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:22px;font-size:15px;line-height:1.7;color:var(--ink);white-space:pre-wrap;word-wrap:break-word}
+.copy .hl{color:var(--fb)}
+.copylbl{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);margin:20px 0 8px}
+.both{font-size:13px;color:var(--ink2);margin-top:12px}
+
+.frame{position:relative;background:#111;border-radius:18px;overflow:hidden;box-shadow:0 18px 40px -18px rgba(35,28,27,.35);margin:0 auto}
+.frame.r45{aspect-ratio:4/5;max-width:440px}
+.frame.r916{aspect-ratio:9/16;max-width:330px}
+.frame.r169{aspect-ratio:16/9;max-width:560px}
+.frame video,.frame img{width:100%;height:100%;object-fit:cover}
+.frame video{background:#000}
+
+/* carrossel */
+.car{position:relative;width:100%;height:100%;overflow:hidden;touch-action:pan-y}
+.car .track{display:flex;height:100%;transition:transform .35s ease}
+.car .it{flex:0 0 100%;height:100%;position:relative}
+.car .it img{cursor:zoom-in}
+.car .arr{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.92);display:flex;align-items:center;justify-content:center;z-index:3;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.car .arr.l{left:10px}.car .arr.r{right:10px}
+.car .arr[hidden]{display:none}
+.car .dots{position:absolute;bottom:10px;left:0;right:0;display:flex;justify-content:center;gap:6px;z-index:3;pointer-events:none}
+.car .dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.55)}
+.car .dots i.on{background:#fff}
+.car .cnt{position:absolute;top:10px;right:10px;background:rgba(0,0,0,.6);color:#fff;font-size:12px;font-weight:600;border-radius:20px;padding:4px 10px;z-index:3}
+
+/* galeria tipo Facebook */
+.fbpost{background:var(--white);border:1px solid var(--line);border-radius:18px;overflow:hidden;max-width:480px;margin:0 auto;box-shadow:0 18px 40px -22px rgba(35,28,27,.35)}
+.fbh{display:flex;align-items:center;gap:10px;padding:12px 14px}
+.fbh .av{width:38px;height:38px;border-radius:50%;background:var(--ink);color:#fff;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+.fbh b{font-size:14px;display:block}.fbh span{font-size:12px;color:var(--ink2)}
+.fbvid{aspect-ratio:16/9;background:#000}
+.fbvid video{width:100%;height:100%;object-fit:contain}
+.fbgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:2px;background:#fff}
+.fbgrid button{position:relative;aspect-ratio:1;overflow:hidden;background:#eee}
+.fbgrid button img{width:100%;height:100%;object-fit:cover}
+.fbgrid button.big{grid-column:span 6;aspect-ratio:4/3}
+.fbgrid button.half{grid-column:span 3}
+.fbgrid button.third{grid-column:span 2}
+.fbgrid .more{position:absolute;inset:0;background:rgba(0,0,0,.5);color:#fff;font-size:28px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.fbempty{padding:34px 22px;text-align:center;background:var(--cream);border-top:1px solid var(--line)}
+.fbempty b{display:block;font-size:15px;margin-bottom:6px}
+.fbempty code{font-size:13px;background:var(--yellow-l);padding:3px 8px;border-radius:6px}
+.fbempty p{font-size:13px}
+.fbfoot{padding:10px 14px;font-size:12.5px;color:var(--ink2);border-top:1px solid var(--line)}
+.lpbtn{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px;background:#F0F2F5;text-decoration:none;color:var(--ink)}
+.lpbtn small{display:block;font-size:11px;color:var(--ink2);text-transform:uppercase;letter-spacing:.06em}
+.lpbtn b{font-size:14px}
+.lpbtn span{font-size:13px;font-weight:600;background:#E4E6EB;border-radius:8px;padding:8px 12px;white-space:nowrap}
+
+/* lightbox */
+.lb{position:fixed;inset:0;background:rgba(15,10,10,.94);z-index:60;display:none;align-items:center;justify-content:center}
+.lb.on{display:flex}
+.lb img{max-width:92vw;max-height:84vh;object-fit:contain;border-radius:8px}
+.lb .x{position:absolute;top:14px;right:16px;color:#fff;font-size:30px;width:44px;height:44px}
+.lb .a{position:absolute;top:50%;transform:translateY(-50%);color:#fff;font-size:36px;width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,.12)}
+.lb .a.l{left:14px}.lb .a.r{right:14px}
+.lb .c{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#fff;font-size:14px}
+
+/* menu */
+.mn{position:fixed;inset:0;z-index:50;background:rgba(35,28,27,.45);display:none}
+.mn.on{display:block}
+.mn .pan{position:absolute;top:0;right:0;bottom:0;width:min(420px,92vw);background:var(--cream);overflow-y:auto;padding:22px 22px 40px}
+.mn .ph{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.mn .ph b{font-size:18px}
+.mn .ph button{font-size:26px;width:40px;height:40px}
+.mn h4{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--coral);margin:18px 0 8px}
+.mn a{display:flex;gap:10px;font-size:14px;padding:8px 10px;border-radius:10px;text-decoration:none;color:var(--ink)}
+.mn a:hover,.mn a.cur{background:var(--white)}
+.mn a em{font-style:normal;color:var(--ink2);min-width:26px;font-size:12px;padding-top:2px}
+
+.bg-steps{counter-reset:s}
+.opt{display:flex;gap:16px;align-items:flex-start}
+.opt .o{flex:0 0 42px;height:42px;border-radius:12px;background:var(--coral);color:#fff;font-weight:700;font-size:18px;display:flex;align-items:center;justify-content:center}
+.end{background:var(--coral);text-align:center}
+.end .wrap{align-items:center;color:#fff}
+.end h1{color:#fff}
+.end p{color:var(--yellow);font-size:19px;margin-top:14px}
+.end .tl{height:56px;width:auto;align-self:center;margin:0 auto 34px}
+
+@media (max-width:860px){
+  :root{--top:54px;--bot:62px}
+  .wrap{padding:30px 18px 48px;justify-content:flex-start}
+  .grid2,.grid3,.post,.idx{grid-template-columns:1fr}
+  .post{gap:26px}
+  .post .media{position:static}
+  .cal{grid-template-columns:1fr 1fr}
+  .day{min-height:0}
+  .day.empty{display:none}
+  .top .sec{font-size:12px}
+  .top .menu span{display:none}
+  .nbtn{padding:9px 14px;font-size:13px}
+  .nbtn .t{display:none}
+  .card{padding:20px}
+  .lead{font-size:17px}
+  .cover .wrap,.div .wrap,.end .wrap{justify-content:center}
+}
+@media (max-width:420px){ .cal{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <img class="logo" src="img/thinklink-logo.png" alt="Thinklink">
+  <div class="sec" id="sec">ZS Camilo · Dezembro 2026</div>
+  <button class="menu" id="menuBtn" aria-label="Abrir menu"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Índice</span></button>
+</header>
+<div class="prog" id="prog"></div>
+
+<main class="stage" id="stage"></main>
+
+<nav class="bot">
+  <button class="nbtn" id="prev"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg><span class="t">Anterior</span></button>
+  <div class="count" id="count"></div>
+  <button class="nbtn next" id="next"><span class="t">Seguinte</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg></button>
+</nav>
+
+<div class="mn" id="mn"><div class="pan"><div class="ph"><b>Índice</b><button id="mnX" aria-label="Fechar">×</button></div><div id="mnList"></div></div></div>
+<div class="lb" id="lb"><button class="x" id="lbX" aria-label="Fechar">×</button><button class="a l" id="lbL">‹</button><img id="lbImg" alt=""><button class="a r" id="lbR">›</button><div class="c" id="lbC"></div></div>
+
+<script>
+const COPY = {"corsa1": "Opel Corsa 1.2 Turbo 100cv GS\n27 352 km · Gasolina · Caixa manual de 6 velocidades\n\nUm citadino com espírito desportivo, ideal para o dia a dia e para viagens mais longas. Tem ecrã tátil com Apple CarPlay e Android Auto, climatização automática, câmara de marcha atrás, sensores de estacionamento, faróis automáticos e modo Sport. É uma viatura Spoticar Premium.\n\nVeja o vídeo 360° deste Corsa e faça a visita completa ao exterior e ao interior, sem sair de casa: https://thinklink-pt.github.io/Opel-Corsa/\n\nPara mais informações ou para marcar um test drive, contacte a ZS Camilo pelo 259 302 380 ou visite o stand na Zona Industrial de Constantim, em Vila Real.\n\n#ZSCamilo #Spoticar #OpelCorsa", "frontera": "Opel Frontera Hybrid 1.2T 145cv GS\nHíbrido a gasolina · Caixa automática de 6 velocidades\n\nUm SUV espaçoso e moderno, que junta a eficiência do motor híbrido ao conforto da caixa automática. Tem quadrante digital, ecrã tátil com navegação e um interior pensado para a família. É uma viatura Spoticar Premium.\n\nPara mais informações ou para marcar um test drive, contacte a ZS Camilo pelo 259 302 380 ou visite o stand na Zona Industrial de Constantim, em Vila Real.\n\n#ZSCamilo #Spoticar #OpelFrontera", "c3": "Citroën C3 1.2 Turbo 100CV M6 MAX\nGasolina · Caixa manual de 6 velocidades\n\nO novo Citroën C3 na versão MAX, a mais completa da gama. Tem ecrã tátil, climatização automática, jantes de liga leve e o conforto característico da Citroën em cada viagem. É uma viatura Spoticar Premium.\n\nPara mais informações ou para marcar um test drive, contacte a ZS Camilo pelo 259 302 380 ou visite o stand na Zona Industrial de Constantim, em Vila Real.\n\n#ZSCamilo #Spoticar #CitroenC3", "c5": "Citroën C5 Aircross 1.2 PureTech 130 Plus\n30 094 km · Gasolina · Caixa manual de 6 velocidades\n\nUm SUV familiar com muito espaço a bordo e o conforto de suspensão que distingue a Citroën. Tem ecrã tátil, climatização automática, arranque sem chave, modo ECO e jantes de liga leve de 18\". É uma viatura Spoticar Premium.\n\nPara mais informações ou para marcar um test drive, contacte a ZS Camilo pelo 259 302 380 ou visite o stand na Zona Industrial de Constantim, em Vila Real.\n\n#ZSCamilo #Spoticar #CitroenC5Aircross", "e208": "Peugeot e208 Allure 136cv · Bateria de 50 kWh\n8 981 km · 100% elétrico · Caixa automática\n\nUm elétrico com poucos quilómetros, ideal para quem quer poupar no dia a dia sem abdicar do estilo Peugeot. Tem i-Cockpit, ecrã tátil, modos de condução, arranque sem chave e travão de estacionamento elétrico. É uma viatura Spoticar Premium.\n\nPara mais informações ou para marcar um test drive, contacte a ZS Camilo pelo 259 302 380 ou visite o stand na Zona Industrial de Constantim, em Vila Real.\n\n#ZSCamilo #Spoticar #Peugeote208", "corsa2": "Opel Corsa 1.2 Turbo 100cv GS\nGasolina · Caixa manual de 6 velocidades\n\nDesportivo, económico e fácil de conduzir na cidade. Tem ecrã tátil com Apple CarPlay e Android Auto, sensores de estacionamento e jantes de liga leve de 16\". É uma viatura Spoticar Premium.\n\nPara mais informações ou para marcar um test drive, contacte a ZS Camilo pelo 259 302 380 ou visite o stand na Zona Industrial de Constantim, em Vila Real.\n\n#ZSCamilo #Spoticar #OpelCorsa", "mokka": "Opel Mokka 1.2T 136cv Edition\n25 147 km · Gasolina · Caixa manual de 6 velocidades\n\nUm SUV compacto com um design que não passa despercebido. Tem o painel digital Pure Panel, assistente de manutenção na faixa, aviso de velocidade excessiva, climatização automática e jantes de liga leve. É uma viatura Spoticar Premium.\n\nPara mais informações ou para marcar um test drive, contacte a ZS Camilo pelo 259 302 380 ou visite o stand na Zona Industrial de Constantim, em Vila Real.\n\n#ZSCamilo #Spoticar #OpelMokka", "p208": "Peugeot 208 Active 1.2 100cv · NOVO\nGasolina · Caixa manual de 6 velocidades\n\nUm Peugeot 208 novo, pronto a estrear. Tem i-Cockpit, ecrã tátil com espelhamento do telemóvel, tomadas USB-C e sistemas de ajuda à condução. É um citadino moderno, ágil e económico.\n\nPara mais informações ou para marcar um test drive, contacte a ZS Camilo pelo 259 302 380 ou visite o stand na Zona Industrial de Constantim, em Vila Real.\n\n#ZSCamilo #Peugeot208 #CarroNovo", "p2008": "Peugeot 2008 1.2 Hybrid 145cv Allure\nHíbrido a gasolina · Caixa automática de 6 velocidades\n\nUm SUV híbrido com a comodidade da caixa automática e consumos reduzidos. Tem i-Cockpit, ecrã tátil com espelhamento do telemóvel, modos de condução, climatização automática e travão de estacionamento elétrico. É uma viatura Spoticar Premium.\n\nPara mais informações ou para marcar um test drive, contacte a ZS Camilo pelo 259 302 380 ou visite o stand na Zona Industrial de Constantim, em Vila Real.\n\n#ZSCamilo #Spoticar #Peugeot2008", "anonovo": "2026 fica para trás e a estrada de 2027 está toda por fazer. Obrigado a todos os que passaram pela ZS Camilo este ano, seja para levar carro novo, seja para tratar do que já tinham. Para o próximo ano desejamos-lhe quilómetros tranquilos, viagens que valham a pena e, sempre que precisar, cá estaremos.\n\nBoas entradas!\n\n#ZSCamilo #AnoNovo #BoasEntradas #VilaReal #2027", "boasfestas": "Este ano, a mensagem de Natal chega na primeira pessoa 🎄 Em nome da família ZS Camilo, o proprietário agradece a todos os clientes que confiaram nesta casa ao longo do ano e à equipa que, todos os dias, faz com que cada carro chegue às mãos certas. Que esta época seja passada com quem mais importa, e que as viagens até casa sejam tranquilas.\n\nFeliz Natal!\n\n#ZSCamilo #FelizNatal #BoasFestas #VilaReal #EmpresaFamiliar", "institucional": "Há sítios onde se compra um carro e há sítios onde dá gosto voltar. Na ZS Camilo encontra viaturas novas e seminovas, seminovos Spoticar com garantia, uma oficina para todas as marcas e uma equipa que acompanha cada cliente do test drive à entrega da chave. Há ainda um espaço pensado para as crianças e um café à espera, enquanto se trata de tudo com calma.\n\nVenha conhecer a ZS Camilo, na Zona Industrial de Constantim, em Vila Real.\n\n#ZSCamilo #VilaReal #StandAutomovel #Spoticar #OficinaAutomovel", "decorar": "Este Natal, até o 2CV entrou no espírito 🎅 A equipa da ZS Camilo arregaçou as mangas e transformou o clássico da casa no carro mais natalício do stand, com luzes, laços e um passageiro muito especial ao volante. Quem passar por Constantim nos próximos dias já sabe onde procurar o Pai Natal.\n\nFeliz Natal!\n\n#ZSCamilo #Natal #Citroen2CV #VilaReal #BoasFestas", "spoticar": "Comprar um carro usado não tem de ser um salto no escuro. Nas viaturas Spoticar da ZS Camilo, cada carro é reparado e verificado, tem garantia até 36 meses e assistência em toda a Europa, e ainda pode experimentá-lo antes de decidir. Se tiver alguma dúvida, a equipa responde a todas, com calma e sem compromisso.\n\n#ZSCamilo #Spoticar #CarrosUsados #Seminovos #VilaReal", "carrossel1": "Do citadino ao SUV de família, há uma escolha para cada estrada 🚗\n\nOpel Frontera Hybrid, Citroën C3, Opel Corsa GS, Citroën C5 Aircross e Peugeot e208 Allure: cinco viaturas Spoticar Premium à espera de novo dono no stand da ZS Camilo. Há opções a gasolina, híbridas e 100% elétricas, com caixa manual ou automática, para quem procura o primeiro carro ou precisa de mais espaço para a família.\n\nBasta deslizar para conhecer cada uma por dentro e por fora. Para marcar um test drive ou saber as condições, é só enviar mensagem ou ligar para o 259 302 380.\n\n#ZSCamilo #Spoticar #CarrosUsados #VilaReal #StandAutomovel", "carrossel2": "Novo ou seminovo, citadino ou SUV: há mais quatro razões para passar pelo stand 🚗\n\nOpel Corsa GS, Opel Mokka Edition, Peugeot 208 Active acabado de estrear e Peugeot 2008 Hybrid. São quatro viaturas com perfis diferentes, a gasolina ou híbridas, com caixa manual ou automática, para quem quer um carro ágil para o dia a dia ou um SUV com mais espaço e conforto.\n\nBasta deslizar para conhecer cada uma por dentro e por fora. Para marcar um test drive ou saber as condições, é só enviar mensagem ou ligar para o 259 302 380.\n\n#ZSCamilo #Spoticar #Peugeot #Opel #VilaReal", "apresentacao": "Quem é de Vila Real conhece o caminho, e quem vem de fora descobre depressa porque vale a viagem. Na ZS Camilo escolhe-se o carro novo ou seminovo, faz-se o test drive, trata-se do financiamento e, quando é preciso, a oficina cuida dele, seja de que marca for. E se for só por uns dias, também há carro para alugar. Uma casa de família que já vai em duas gerações, com a mesma vontade de pôr toda a gente na estrada.\n\n#ZSCamilo #VilaReal #StandAutomovel #Spoticar #OficinaAutomovel", "dicas": "Com o frio, a chuva e a geada, o carro também precisa de entrar em modo inverno. Pneus, bateria, escovas, luzes e travões são os pontos que mais sofrem nesta altura do ano, e uma verificação a tempo evita surpresas na estrada. A oficina da ZS Camilo trata de tudo, seja qual for a marca do carro. Basta marcar pelo 259 302 380.\n\n#OficinaAutomovel #DicasDeInverno #Citroen #ZSCamilo #VilaReal"};
+
+const SLUG = {corsa1:'opel-corsa-branco',frontera:'opel-frontera',c3:'citroen-c3',c5:'citroen-c5-aircross',e208:'peugeot-e208',corsa2:'opel-corsa-cinzento',mokka:'opel-mokka',p208:'peugeot-208',p2008:'peugeot-2008'};
+const WD = {16:'Qua',17:'Qui',18:'Sex',19:'Sáb',20:'Dom',21:'Seg',22:'Ter',23:'Qua',24:'Qui',25:'Sex',26:'Sáb',27:'Dom',28:'Seg',29:'Ter',30:'Qua',31:'Qui'};
+const imgs = (p,n)=>Array.from({length:n},(_,i)=>`img/${p}-${i+1}.jpg`);
+
+/* ---------- publicações ---------- */
+const FB = [
+ {d:16,k:'post',type:'Post · Carrossel',title:'Apresentação da ZS Camilo',m:{t:'imgs',src:imgs('apresentacao',3)},copy:'apresentacao',both:1},
+ {d:17,k:'viatura',type:'Viatura · Vídeo 360° e visita virtual',title:'Opel Corsa 1.2 Turbo 100cv GS',spec:'27 352 km · Gasolina · Caixa manual de 6 velocidades',m:{t:'fb',car:'corsa1',video:'vid/opel-corsa-360',lp:true},copy:'corsa1'},
+ {d:18,k:'viatura',type:'Viatura',title:'Opel Frontera Hybrid 1.2T 145cv GS',spec:'Híbrido a gasolina · Caixa automática de 6 velocidades',m:{t:'fb',car:'frontera'},copy:'frontera'},
+ {d:19,k:'viatura',type:'Viatura',title:'Citroën C3 1.2 Turbo 100CV M6 MAX',spec:'Gasolina · Caixa manual de 6 velocidades',m:{t:'fb',car:'c3'},copy:'c3'},
+ {d:19,k:'story',type:'Story',title:'Instalações',m:{t:'vid',src:'vid/storie-instalacoes',r:'r916'},both:1},
+ {d:20,k:'reel',type:'Reel',title:'Decorar o carro de Natal',m:{t:'vid',src:'vid/reel-decorar',r:'r916'},copy:'decorar',both:1},
+ {d:21,k:'viatura',type:'Viatura',title:'Citroën C5 Aircross 1.2 PureTech 130 Plus',spec:'30 094 km · Gasolina · Caixa manual de 6 velocidades',m:{t:'fb',car:'c5'},copy:'c5'},
+ {d:21,k:'story',type:'Story',title:'Viaturas disponíveis',m:{t:'vid',src:'vid/storie-viaturas',r:'r916'},both:1},
+ {d:22,k:'viatura',type:'Viatura',title:'Peugeot e208 Allure 136cv · Bateria de 50 kWh',spec:'8 981 km · 100% elétrico · Caixa automática',m:{t:'fb',car:'e208'},copy:'e208'},
+ {d:23,k:'viatura',type:'Viatura',title:'Opel Corsa 1.2 Turbo 100cv GS',spec:'Gasolina · Caixa manual de 6 velocidades',m:{t:'fb',car:'corsa2'},copy:'corsa2'},
+ {d:24,k:'reel',type:'Reel',title:'Boas Festas',m:{t:'vid',src:'vid/reel-boas-festas',r:'r916'},copy:'boasfestas',both:1},
+ {d:25,k:'story',type:'Story',title:'Feliz Natal',m:{t:'img',src:'img/storie-feliz-natal.jpg',r:'r916'},both:1},
+ {d:26,k:'post',type:'Post · Carrossel',title:'Compromisso Spoticar',m:{t:'imgs',src:imgs('spoticar',6)},copy:'spoticar',both:1},
+ {d:27,k:'viatura',type:'Viatura',title:'Opel Mokka 1.2T 136cv Edition',spec:'25 147 km · Gasolina · Caixa manual de 6 velocidades',m:{t:'fb',car:'mokka'},copy:'mokka'},
+ {d:28,k:'viatura',type:'Viatura',title:'Peugeot 208 Active 1.2 100cv · Novo',spec:'Novo · Gasolina · Caixa manual de 6 velocidades',m:{t:'fb',car:'p208'},copy:'p208'},
+ {d:29,k:'reel',type:'Reel',title:'Apresentação institucional',m:{t:'vid',src:'vid/reel-institucional',r:'r916'},copy:'institucional',both:1},
+ {d:30,k:'viatura',type:'Viatura',title:'Peugeot 2008 1.2 Hybrid 145cv Allure',spec:'Híbrido a gasolina · Caixa automática de 6 velocidades',m:{t:'fb',car:'p2008'},copy:'p2008'},
+ {d:31,k:'post',type:'Post',title:'Feliz Ano Novo',m:{t:'img',src:'img/ano-novo.jpg',r:'r45'},copy:'anonovo',both:1},
+ {d:31,k:'story',type:'Story',title:'Feliz Ano Novo',m:{t:'vid',src:'vid/storie-ano-novo',r:'r916'},both:1},
+];
+const IG = [
+ {d:16,k:'post',type:'Post · Carrossel',title:'Apresentação da ZS Camilo',m:{t:'imgs',src:imgs('apresentacao',3)},copy:'apresentacao',both:1},
+ {d:18,k:'post',type:'Post · Carrossel de vídeos',title:'Carrossel Automóveis',m:{t:'vids',src:['car-frontera','car-c3','car-corsa','car-c5','car-e208'].map(s=>'vid/'+s)},copy:'carrossel1'},
+ {d:19,k:'story',type:'Story',title:'Instalações',m:{t:'vid',src:'vid/storie-instalacoes',r:'r916'},both:1},
+ {d:20,k:'reel',type:'Reel',title:'Decorar o carro de Natal',m:{t:'vid',src:'vid/reel-decorar',r:'r916'},copy:'decorar',both:1},
+ {d:21,k:'story',type:'Story',title:'Viaturas disponíveis',m:{t:'vid',src:'vid/storie-viaturas',r:'r916'},both:1},
+ {d:22,k:'post',type:'Post · Carrossel',title:'Modo inverno: ativo',m:{t:'imgs',src:imgs('dicas',6)},copy:'dicas'},
+ {d:24,k:'reel',type:'Reel',title:'Boas Festas',m:{t:'vid',src:'vid/reel-boas-festas',r:'r916'},copy:'boasfestas',both:1},
+ {d:25,k:'story',type:'Story',title:'Feliz Natal',m:{t:'img',src:'img/storie-feliz-natal.jpg',r:'r916'},both:1},
+ {d:26,k:'post',type:'Post · Carrossel',title:'Compromisso Spoticar',m:{t:'imgs',src:imgs('spoticar',6)},copy:'spoticar',both:1},
+ {d:27,k:'post',type:'Post · Carrossel de vídeos',title:'Carrossel Automóveis 2',m:{t:'vids',src:['car-corsa2','car-mokka','car-208','car-2008'].map(s=>'vid/'+s)},copy:'carrossel2'},
+ {d:29,k:'reel',type:'Reel',title:'Apresentação institucional',m:{t:'vid',src:'vid/reel-institucional',r:'r916'},copy:'institucional',both:1},
+ {d:31,k:'post',type:'Post',title:'Feliz Ano Novo',m:{t:'img',src:'img/ano-novo.jpg',r:'r45'},copy:'anonovo',both:1},
+ {d:31,k:'story',type:'Story',title:'Feliz Ano Novo',m:{t:'vid',src:'vid/storie-ano-novo',r:'r916'},both:1},
+];
+
+/* ---------- utilitários ---------- */
+const esc = s => s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const linkify = s => esc(s).replace(/(https?:\/\/[^\s]+)/g,'<a class="hl" href="$1" target="_blank" rel="noopener">$1</a>');
+const IC = {l:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#231C1B" stroke-width="2.6" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg>', r:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#231C1B" stroke-width="2.6" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg>'};
+
+function carousel(items){ // items: html strings
+  const n=items.length;
+  return `<div class="car" data-n="${n}"><div class="track">${items.map(h=>`<div class="it">${h}</div>`).join('')}</div>
+  ${n>1?`<button class="arr l" hidden aria-label="Anterior">${IC.l}</button><button class="arr r" aria-label="Seguinte">${IC.r}</button><div class="dots">${items.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('')}</div><div class="cnt">1/${n}</div>`:''}</div>`;
+}
+const vtag = (src,fit) => `<video src="${src}.mp4" poster="${src}.jpg" controls playsinline preload="none"${fit?` style="object-fit:${fit}"`:''}></video>`;
+
+function media(p, net){
+  const m=p.m;
+  if(m.t==='imgs') return `<div class="frame r45">${carousel(m.src.map((s,i)=>`<img src="${s}" alt="${esc(p.title)} ${i+1}" loading="lazy" data-zoom="${m.src.join('|')}" data-i="${i}">`))}</div>`;
+  if(m.t==='vids') return `<div class="frame r45">${carousel(m.src.map(s=>vtag(s)))}</div>`;
+  if(m.t==='vid') return `<div class="frame ${m.r}">${vtag(m.src)}</div>`;
+  if(m.t==='img') return `<div class="frame ${m.r}"><img src="${m.src}" alt="${esc(p.title)}" loading="lazy" data-zoom="${m.src}" data-i="0" style="cursor:zoom-in"></div>`;
+  if(m.t==='fb'){
+    const slug=SLUG[m.car];
+    return `<div class="fbpost"><div class="fbh"><div class="av">ZS</div><div><b>ZS Camilo</b><span>${p.d} de dezembro · Facebook</span></div></div>
+      ${m.video?`<div class="fbvid">${vtag(m.video,'contain')}</div>`:''}
+      <div class="fbgal" data-slug="${slug}"><div class="fbempty"><b>A carregar fotografias…</b></div></div>
+      ${m.lp?`<a class="lpbtn" href="https://thinklink-pt.github.io/Opel-Corsa/" target="_blank" rel="noopener"><div><small>thinklink-pt.github.io</small><b>Opel Corsa GS · Visita virtual 360°</b></div><span>Abrir página</span></a>`:''}
+    </div>`;
+  }
+  return '';
+}
+
+function postSlide(p, net, i, total){
+  const isFB = net==='fb';
+  const copyTxt = p.copy && COPY[p.copy] ? COPY[p.copy].trim() : null;
+  return `<div class="wrap"><div class="post">
+    <div class="media">${media(p,net)}</div>
+    <div>
+      <div class="phead"><span class="date">${WD[p.d]} · ${p.d} dez</span><span class="net ${net}">${isFB?'Facebook':'Instagram'}</span><span class="type">${p.type}</span></div>
+      <h2>${esc(p.title)}</h2>
+      ${p.spec?`<div class="spec">${esc(p.spec)}</div>`:''}
+      <div class="copylbl">Descrição</div>
+      ${copyTxt?`<div class="copy">${linkify(copyTxt)}</div>`:`<div class="copy" style="color:var(--ink2)">Os stories são publicados sem descrição.</div>`}
+      ${p.both?`<div class="both">Publicado também no ${isFB?'Instagram':'Facebook'}.</div>`:''}
+      ${p.m.t==='fb'&&!p.m.lp?`<div class="both">Publicação com todas as fotografias enviadas pela ZS Camilo, sem edição.</div>`:''}
+    </div>
+  </div></div>`;
+}
+
+function calSlide(list, net, firstIdx){
+  const days=[];
+  for(let d=16; d<=31; d++){
+    const evs=list.map((p,j)=>({p,j})).filter(o=>o.p.d===d);
+    days.push(`<div class="day${evs.length?'':' empty'}"><div class="dh"><span class="dn">${d}</span><span class="dw">${WD[d]}</span></div>
+      ${evs.map(o=>`<button class="ev k-${o.p.k}" data-go="${firstIdx+o.j}"><i></i>${esc(o.p.title)}</button>`).join('')}</div>`);
+  }
+  const isFB=net==='fb';
+  return `<div class="wrap">
+    <div class="kicker">Calendário editorial · ${isFB?'Facebook':'Instagram'}</div>
+    <h2>${isFB?'Facebook':'Instagram'}: 16 a 31 de dezembro</h2>
+    <div class="legend">${isFB?'<span><i style="background:#3D8BFD"></i>Viatura</span>':''}<span><i style="background:var(--coral)"></i>Post</span><span><i style="background:#9B59D0"></i>Reel</span><span><i style="background:#E8A33C"></i>Story</span><span style="margin-left:auto">Clique numa publicação para a ver</span></div>
+    <div class="cal">${days.join('')}</div>
+  </div>`;
+}
+
+/* ---------- diapositivos ---------- */
+const S = []; // {sec, title, cls, html}
+const add = (sec,title,html,cls='') => S.push({sec,title,html,cls});
+
+add('Capa','Capa',`<div class="wrap">
+  <img class="tl" src="img/thinklink-logo.png" alt="Thinklink">
+  <h1>Diagnóstico digital<br>e calendário editorial</h1>
+  <div class="sub">ZS Camilo · Dezembro 2026</div>
+  <div class="meta"><span>Facebook</span><span>Instagram</span><span>Reels e stories</span></div>
+</div>`,'cover');
+
+add('Índice','Índice',`<div class="wrap">
+  <div class="kicker">Índice</div><h2>O que vamos ver</h2>
+  <div class="idx">
+    <button data-goto="sec1"><span class="num">1</span><div><div class="t">Diagnóstico</div><div class="d">Facebook, Instagram, website e concorrência</div></div></button>
+    <button data-goto="sec2"><span class="num">2</span><div><div class="t">Estratégia para redes sociais</div><div class="d">O papel de cada rede e a proposta de diferenciação</div></div></button>
+    <button data-goto="sec3"><span class="num">3</span><div><div class="t">Calendário editorial</div><div class="d">Facebook e Instagram, de 16 a 31 de dezembro</div></div></button>
+    <button data-goto="sec4"><span class="num">4</span><div><div class="t">Conclusões e aprovações</div><div class="d">O que precisamos da ZS Camilo</div></div></button>
+  </div></div>`);
+
+/* 1. DIAGNÓSTICO */
+add('1 · Diagnóstico','Diagnóstico',`<div class="wrap" id="sec1"><div class="n">1</div><h1>Diagnóstico</h1><p>Um retrato breve da presença digital da ZS Camilo antes de começarmos.</p></div>`,'div');
+
+add('1 · Diagnóstico','Facebook',`<div class="wrap">
+  <div class="kicker">Diagnóstico · Facebook</div><h2>Facebook</h2>
+  <div class="stats"><div class="stat"><b>±2 mil</b><span>seguidores</span></div><div class="stat"><b>82%</b><span>de recomendações</span></div><div class="stat"><b>9</b><span>avaliações</span></div></div>
+  <div class="grid2">
+    <div class="card"><h3>Pontos fortes</h3><ul class="pts good">
+      <li>Tem cerca de 2 mil seguidores, uma boa base para um stand do interior.</li>
+      <li>A página está bem preenchida: morada, telefone, email, site, horário e botão "Marcar agora".</li>
+      <li>82% de recomendações, mas com apenas 9 avaliações.</li></ul></div>
+    <div class="card"><h3>Pontos a melhorar</h3><ul class="pts">
+      <li><b>Página parada.</b> Antes da vaga de emprego publicada em outubro, a última publicação era de janeiro de 2025. São cerca de 10 meses sem comunicação, e quem visita a página fica com a ideia de que a empresa está inativa.</li>
+      <li><b>Capa desatualizada.</b> A capa é a imagem de lançamento do Mazda6e, de janeiro de 2025. Mostra uma única marca, quando a ZS Camilo é multimarca e tem oficina.</li>
+      <li><b>Descrição pouco apelativa.</b> "Esta é a página oficial de Facebook da empresa Representações Automóveis Z. Sousa &amp; Camilo, Lda" não diz o que a empresa faz nem porque se deve escolhê-la.</li>
+      <li><b>Conteúdo de marca, não da casa.</b> As publicações anteriores usam sobretudo imagens oficiais das marcas. Quase não se veem o stand, a equipa, a oficina nem as viaturas reais em stock.</li>
+      <li><b>Poucas avaliações.</b> 9 avaliações é pouco para uma empresa com mais de 50 anos. Vale a pena pedir avaliações aos clientes no momento da entrega da viatura.</li></ul></div>
+  </div></div>`);
+
+add('1 · Diagnóstico','Instagram',`<div class="wrap">
+  <div class="kicker">Diagnóstico · Instagram</div><h2>Instagram</h2>
+  <div class="stats"><div class="stat"><b>186</b><span>seguidores</span></div><div class="stat"><b>247</b><span>contas seguidas</span></div><div class="stat"><b>98</b><span>publicações</span></div></div>
+  <div class="grid2">
+    <div class="card"><ul class="pts">
+      <li><b>Audiência muito pequena.</b> Tem 186 seguidores, contra cerca de 2 mil no Facebook, e segue mais contas (247) do que as que o seguem, o que transmite pouca autoridade.</li>
+      <li><b>Inatividade.</b> Tem o mesmo período parado que o Facebook, e as 98 publicações estão espalhadas por vários anos.</li></ul></div>
+    <div class="card"><ul class="pts">
+      <li><b>Feed sem identidade visual.</b> Cada publicação tem um estilo diferente: tipos de letra, cores e formatos variados. Não há uma linha gráfica que torne a marca reconhecível.</li>
+      <li><b>Bio.</b> Tem a informação essencial (site, contactos de Vila Real e Bragança, "Mais de 50 anos de História(s)"), mas pode ser mais clara sobre os serviços: viaturas novas e seminovas, Spoticar e oficina.</li></ul></div>
+  </div></div>`);
+
+add('1 · Diagnóstico','Website e concorrência',`<div class="wrap">
+  <div class="kicker">Diagnóstico · Website e concorrência</div>
+  <div class="grid2">
+    <div class="card"><h3>Website</h3><p>A ZS Camilo informou que o site vai ser substituído em breve, por isso não faz sentido analisá-lo a fundo. Ficam só os pontos a garantir no novo site: estar ligado às redes sociais, ser rápido, ter as viaturas com toda a informação e ter um contacto direto por viatura.</p></div>
+    <div class="card"><h3>Concorrência</h3><p>Nas redes sociais, a concorrência segue quase toda o mesmo modelo: publica as viaturas com as fotografias do anúncio e a descrição, sem trabalho de criação. Nenhum se distingue pela experiência digital nem pela proximidade.</p></div>
+  </div>
+  <h3 class="mt">A ZS Camilo tem vantagens que nenhum concorrente local tem:</h3>
+  <div class="chips"><span class="chip">Mais de 50 anos de história</span><span class="chip">Duas gerações da mesma família</span><span class="chip">Marcas oficiais</span><span class="chip">O selo Spoticar</span><span class="chip">Oficina própria</span></div>
+  <div class="quote">Neste momento, nenhuma destas vantagens está a ser comunicada.</div>
+</div>`);
+
+add('1 · Diagnóstico','Conclusão',`<div class="wrap">
+  <div class="kicker">Diagnóstico · Conclusão</div><h2>Conclusão</h2>
+  <p class="lead">A ZS Camilo tem notoriedade e credibilidade, mas a presença digital não as reflete.</p>
+  <div class="grid3 mt">
+    <div class="card"><h3>O que é preciso corrigir</h3><ul class="pts"><li>As páginas estão paradas.</li><li>A imagem é inconsistente.</li><li>O conteúdo não mostra a casa nem as pessoas.</li></ul></div>
+    <div class="card y"><h3>Como o plano responde</h3><ul class="pts"><li><b>No Facebook:</b> as viaturas publicadas com todas as fotografias e a descrição completa.</li><li><b>No Instagram:</b> uma comunicação mais próxima e mais jovem.</li><li><b>Diferenciação:</b> o vídeo 360° e a página própria de cada viatura, que nenhum concorrente da zona oferece.</li></ul></div>
+    <div class="card"><h3>Recomenda-se ainda</h3><ul class="pts"><li>Atualizar a capa e a descrição do Facebook.</li><li>Pedir avaliações aos clientes de forma sistemática.</li></ul></div>
+  </div>
+  <div class="quote">A prioridade é retomar uma publicação regular e uniformizar a identidade visual.</div>
+</div>`);
+
+/* 2. ESTRATÉGIA */
+add('2 · Estratégia','Estratégia para redes sociais',`<div class="wrap" id="sec2"><div class="n">2</div><h1>Estratégia para redes sociais</h1><p>Cada rede com o papel que funciona melhor.</p></div>`,'div');
+
+add('2 · Estratégia','Ajuste da estratégia',`<div class="wrap">
+  <div class="kicker">Estratégia</div><h2>Um papel diferente para cada rede</h2>
+  <p class="lead">No plano inicial, tínhamos previsto publicar os mesmos posts no Facebook e no Instagram. Depois de analisarmos a concorrência e a forma como o público de cada rede procura viaturas, propomos ajustar a estratégia e dar a cada rede o papel que funciona melhor.</p>
+  <div class="grid3 mt">
+    <div class="card"><span class="tag" style="background:#DCE9FF">Facebook</span><h3 class="mt" style="margin-top:14px">As viaturas tal como são</h3><p>Todas as fotografias e a descrição completa de cada viatura.</p></div>
+    <div class="card"><span class="tag" style="background:#FBE0EA">Instagram</span><h3 style="margin-top:14px">Mais próximo e mais jovem</h3><p>A casa, a equipa, a oficina, os conselhos e as razões para comprar na ZS Camilo.</p></div>
+    <div class="card"><span class="tag">Reels e stories</span><h3 style="margin-top:14px">Iguais nas duas redes</h3><p>Publicados da mesma forma no Facebook e no Instagram.</p></div>
+  </div></div>`);
+
+add('2 · Estratégia','Facebook: as viaturas tal como são',`<div class="wrap">
+  <div class="kicker">Estratégia · Facebook</div><h2>Facebook: as viaturas tal como são</h2>
+  <div class="grid2">
+    <div><p class="lead">No Facebook, quem procura carro quer ver a viatura sem filtros: todas as fotografias em pormenor e a descrição completa, sem edições nem publicações trabalhadas. É isso que o público espera e é o formato que os outros stands usam.</p>
+    <p class="mt">Por isso, cada viatura passa a ser publicada com as fotografias enviadas pela ZS Camilo e a respetiva descrição.</p></div>
+    <div class="card c" style="align-self:start"><h3 style="font-size:22px">Incluído sem qualquer custo adicional</h3><p>Como este formato não acrescenta trabalho de criação, apenas de agendamento, este serviço fica incluído sem qualquer custo adicional.</p></div>
+  </div></div>`);
+
+add('2 · Estratégia','O que distingue a ZS Camilo',`<div class="wrap">
+  <div class="kicker">Estratégia · Diferenciação</div><h2>O que distingue a ZS Camilo da concorrência</h2>
+  <div class="post">
+    <div class="media"><div class="frame r169">${vtag('vid/opel-corsa-360','contain')}</div>
+      <div style="text-align:center"><a class="btn" href="https://thinklink-pt.github.io/Opel-Corsa/" target="_blank" rel="noopener">Ver a página do Opel Corsa <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a></div></div>
+    <div>
+      <p>Se todos publicam da mesma forma, a diferença tem de estar na experiência que se oferece a quem vê o carro. Propomos, para as viaturas em destaque:</p>
+      <div class="mt" style="display:flex;flex-direction:column;gap:14px">
+        <div class="opt"><span class="o">1</span><p><strong>Vídeo da viatura a rodar 360°</strong>, para mostrar o carro de todos os ângulos de forma dinâmica.</p></div>
+        <div class="opt"><span class="o">2</span><p><strong>Página própria para cada viatura</strong>, onde o cliente pode explorar o exterior e entrar no interior como se estivesse no stand. Junto à visita estão as características e o equipamento do carro.</p></div>
+        <div class="opt"><span class="o">3</span><p><strong>Formulário de contacto específico dessa viatura</strong>, para que cada pedido chegue já identificado com o carro em causa. Assim, a ZS Camilo recebe contactos diretos de clientes realmente interessados.</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="grid2 mt">
+    <div class="card"><p>Estas páginas ganham ainda mais importância porque o site atual tem alguns pontos a melhorar: não é muito intuitivo, é lento a carregar e tem alguns erros que podem afastar quem está a pesquisar. Uma página rápida e pensada para cada viatura garante que o interesse gerado nas redes não se perde pelo caminho.</p></div>
+    <div class="card y"><p><strong>Um exemplo completo, feito gratuitamente.</strong> Para que possam ver na prática como funciona, desenvolvemos o exemplo do Opel Corsa 1.2 Turbo 100cv GS: o vídeo 360° e a página com a visita ao exterior e ao interior, as características e o formulário de contacto.</p></div>
+  </div>
+  <div class="card mt"><p>Caso pretendam avançar com este serviço, a ideia é definir um número de viaturas por mês e escolher, em conjunto com o responsável das vendas, as que merecem este destaque e este investimento. Se tiverem interesse, enviamos um orçamento.</p>
+  <p>Se optarem por não avançar com o vídeo e as páginas, as publicações completas de cada viatura no Facebook mantêm-se exatamente como descrito acima. Esta proposta é apenas uma forma de diferenciar a ZS Camilo da concorrência e não altera o que já está acordado.</p></div>
+</div>`);
+
+add('2 · Estratégia','Instagram, reels e stories',`<div class="wrap">
+  <div class="kicker">Estratégia · Instagram</div><h2>Instagram: uma comunicação mais próxima e mais jovem</h2>
+  <div class="grid2">
+    <div class="card"><p>No Instagram, mantemos os 6 posts mensais acordados no plano, mas com uma comunicação mais trabalhada e mais jovem, adequada ao público desta rede.</p><p>Aqui o objetivo não é vender viatura atrás de viatura, o que acaba por cansar, mas mostrar a casa, a equipa, a oficina, os conselhos e as razões para comprar na ZS Camilo, sempre a gerar confiança.</p></div>
+    <div class="card dark"><h3>Reels e stories</h3><p>Os reels e os stories são publicados da mesma forma no Facebook e no Instagram. Há também posts que entram nas duas redes. Em dezembro, são eles:</p>
+      <ul class="pts mt" style="margin-top:14px"><li>Apresentação da ZS Camilo</li><li>Compromisso Spoticar</li><li>Feliz Ano Novo</li></ul></div>
+  </div></div>`);
+
+/* 3. CALENDÁRIO */
+add('3 · Calendário','Calendário editorial',`<div class="wrap" id="sec3"><div class="n">3</div><h1>Calendário editorial</h1><p>Primeiro o Facebook, depois o Instagram. Em cada publicação, o criativo e a descrição.</p></div>`,'div');
+
+add('3 · Calendário','Nota sobre dezembro',`<div class="wrap">
+  <div class="kicker">Calendário · Nota</div><h2>Um primeiro mês mais curto</h2>
+  <p class="lead">Este calendário apresenta conteúdos apenas para as três últimas semanas de dezembro. Por ser o primeiro mês de trabalho, houve atrasos nas filmagens, que atrasaram também o desenvolvimento dos conteúdos.</p>
+  <div class="card y mt"><h3>Para janeiro</h3><p>É importante marcar as filmagens o mais cedo possível e acordar o plano estratégico com o responsável comercial.</p></div>
+</div>`);
+
+const fbCal = S.length; add('3 · Calendário · Facebook','Calendário Facebook','');
+const fbStart = S.length;
+FB.forEach((p,i)=>add('3 · Calendário · Facebook',`${p.d} dez · ${p.title}`,postSlide(p,'fb',i,FB.length)));
+S[fbCal].html = calSlide(FB,'fb',fbStart);
+
+const igCal = S.length; add('3 · Calendário · Instagram','Calendário Instagram','');
+const igStart = S.length;
+IG.forEach((p,i)=>add('3 · Calendário · Instagram',`${p.d} dez · ${p.title}`,postSlide(p,'ig',i,IG.length)));
+S[igCal].html = calSlide(IG,'ig',igStart);
+
+/* 4. CONCLUSÕES */
+add('4 · Conclusões','Conclusões e aprovações',`<div class="wrap" id="sec4"><div class="n">4</div><h1>Conclusões e aprovações</h1><p>O que precisamos da ZS Camilo para avançar.</p></div>`,'div');
+
+add('4 · Conclusões','O que precisamos',`<div class="wrap">
+  <div class="kicker">Conclusões e aprovações</div><h2>O que precisamos da ZS Camilo</h2>
+  <div style="display:flex;flex-direction:column;gap:16px">
+    <div class="card opt"><span class="o">1</span><div><h3>Aprovação dos conteúdos</h3><p>Precisamos da aprovação dos conteúdos deste calendário antes de os agendarmos.</p></div></div>
+    <div class="card opt"><span class="o">2</span><div><h3>Viaturas no Facebook</h3><p>Pretendem mesmo publicar todas as viaturas enviadas este mês? Se sim, conseguem garantir stock novo para publicar no próximo mês? Ou preferem fazer uma seleção de viaturas?</p></div></div>
+    <div class="card opt"><span class="o">3</span><div><h3>Filmagens e plano de janeiro</h3><p>Dezembro foi o mês de arranque. A partir de janeiro, os reels passam a ser de viaturas específicas, com o responsável comercial a apresentá-las. Para isso, precisamos de marcar as filmagens o mais cedo possível e acordar com ele o plano estratégico do mês.</p></div></div>
+  </div></div>`);
+
+add('4 · Conclusões','Fundo das fotografias',`<div class="wrap">
+  <div class="kicker">Nota</div><h2>Alteração do fundo das fotografias</h2>
+  <p class="lead">Quanto à mudança do fundo das fotografias, é possível fazê-la, mas há vários caminhos, cada um com as suas limitações:</p>
+  <div class="grid3 mt">
+    <div class="card"><span class="tag">1</span><h3 style="margin-top:12px">Inteligência artificial gratuita</h3><p>É a opção mais rápida, mas não garante que a viatura fica igual à original. Pormenores como as jantes, as óticas, os logótipos ou a matrícula são facilmente alterados pela IA, e num anúncio de uma viatura isso não pode acontecer, porque o cliente tem de ver exatamente o carro que vai encontrar no stand.</p></div>
+    <div class="card"><span class="tag">2</span><h3 style="margin-top:12px">Edição manual</h3><p>Recortar a viatura e colocá-la num fundo novo. Para além de o resultado tender a ficar pouco realista, com sombras, reflexos e contornos que não batem certo com o novo fundo, é um trabalho muito demorado em cada fotografia. O tempo que a Thinklink levaria a fazê-lo e o valor que teria de cobrar por esse serviço não compensariam nem para nós nem para a ZS Camilo.</p></div>
+    <div class="card"><span class="tag">3</span><h3 style="margin-top:12px">Programas pagos</h3><p>Existem ferramentas pensadas para stands automóveis, cujo preço varia de acordo com o número de fotografias a alterar. Caso pretenda seguir por este caminho, podemos pedir orçamentos e apresentar-lhe as opções.</p></div>
+  </div>
+  <div class="card y mt"><p>Ainda assim, se a intenção for mesmo mudar o fundo de forma definitiva, o investimento que mais compensa é alterar a zona onde as fotografias são tiradas, por exemplo pintando as paredes e o chão ou colocando um fundo próprio. Desta forma, todas as fotografias passam a sair já com o fundo pretendido, sem custos de edição mensais e sem qualquer risco de alterar a viatura.</p></div>
+  <div class="card c mt"><h3>A nossa opinião</h3><p>As fotografias atuais estão bem: têm qualidade, são limpas e mostram a viatura sem distrações nem ruído à volta. Compreendemos e concordamos com a vontade de dar mais destaque aos carros, mas não nos parece que seja algo que esteja mal ao ponto de justificar um investimento em programas. Se a intenção for mesmo mudar, recomendamos mudar o espaço real das fotografias. 🙂</p></div>
+</div>`);
+
+add('Fim','Obrigado',`<div class="wrap"><img class="tl" src="img/thinklink-logo.png" alt="Thinklink"><h1>Obrigado</h1><p>Ficamos a aguardar o vosso feedback.</p><a class="btn ghost" style="border-color:#fff;color:#fff" href="https://thinklink.pt" target="_blank" rel="noopener">thinklink.pt</a></div>`,'end');
+
+/* ---------- montar ---------- */
+const stage=document.getElementById('stage');
+stage.innerHTML = S.map((s,i)=>`<section class="slide ${s.cls}" data-i="${i}">${s.html}</section>`).join('');
+const slides=[...stage.children];
+const secStart = {}; slides.forEach((el,i)=>{ const a=el.querySelector('[id^=sec]'); if(a) secStart[a.id]=i; });
+
+// menu
+let lastSec=null, mh='';
+S.forEach((s,i)=>{ const sec=s.sec.split(' · ').slice(0,2).join(' · '); if(sec!==lastSec){ mh+=`<h4>${s.sec}</h4>`; lastSec=sec;} mh+=`<a href="#${i+1}" data-go="${i}"><em>${i+1}</em>${esc(s.title)}</a>`; });
+document.getElementById('mnList').innerHTML=mh;
+
+let cur=0;
+function go(n, fromHash){
+  n=Math.max(0,Math.min(slides.length-1,n));
+  slides.forEach((el,i)=>{ el.classList.toggle('on',i===n); el.classList.toggle('back',i<n); });
+  stage.querySelectorAll('video').forEach(v=>{ if(!v.paused) v.pause(); });
+  cur=n; slides[n].scrollTop=0;
+  document.getElementById('count').textContent=`${n+1} / ${slides.length}`;
+  document.getElementById('prog').style.width=((n+1)/slides.length*100)+'%';
+  document.getElementById('sec').textContent=S[n].sec==='Capa'?'ZS Camilo · Dezembro 2026':S[n].sec;
+  document.getElementById('prev').disabled=n===0; document.getElementById('next').disabled=n===slides.length-1;
+  document.querySelectorAll('#mnList a').forEach(a=>a.classList.toggle('cur',+a.dataset.go===n));
+  if(!fromHash) history.replaceState(null,'','#'+(n+1));
+  // carregar galerias próximas
+  [n,n+1].forEach(k=>slides[k]&&slides[k].querySelectorAll('.fbgal:not([data-done])').forEach(loadGal));
+}
+document.getElementById('prev').onclick=()=>go(cur-1);
+document.getElementById('next').onclick=()=>go(cur+1);
+document.addEventListener('keydown',e=>{
+  if(document.getElementById('lb').classList.contains('on')){ if(e.key==='Escape') closeLB(); if(e.key==='ArrowRight') lbStep(1); if(e.key==='ArrowLeft') lbStep(-1); return; }
+  if(e.target.tagName==='VIDEO') return;
+  if(e.key==='ArrowRight'||e.key==='PageDown') go(cur+1);
+  if(e.key==='ArrowLeft'||e.key==='PageUp') go(cur-1);
+});
+document.addEventListener('click',e=>{
+  const g=e.target.closest('[data-go]'); if(g){ e.preventDefault(); go(+g.dataset.go); closeMenu(); return; }
+  const t=e.target.closest('[data-goto]'); if(t){ go(secStart[t.dataset.goto]); return; }
+  const z=e.target.closest('[data-zoom]'); if(z){ openLB(z.dataset.zoom.split('|'),+z.dataset.i); return; }
+});
+const mn=document.getElementById('mn');
+document.getElementById('menuBtn').onclick=()=>{ mn.classList.add('on'); const c=mn.querySelector('a.cur'); if(c) c.scrollIntoView({block:'center'}); };
+function closeMenu(){ mn.classList.remove('on'); }
+document.getElementById('mnX').onclick=closeMenu;
+mn.addEventListener('click',e=>{ if(e.target===mn) closeMenu(); });
+
+// deslizar entre diapositivos (fora dos carrosséis e vídeos)
+let tx=null,ty=null,skip=false;
+stage.addEventListener('touchstart',e=>{ skip=!!e.target.closest('.car,video,.fbgrid,.cal'); tx=e.touches[0].clientX; ty=e.touches[0].clientY; },{passive:true});
+stage.addEventListener('touchend',e=>{ if(tx===null||skip) return; const dx=e.changedTouches[0].clientX-tx, dy=e.changedTouches[0].clientY-ty; if(Math.abs(dx)>70&&Math.abs(dx)>Math.abs(dy)*1.6) go(cur+(dx<0?1:-1)); tx=null; },{passive:true});
+
+// carrosséis
+function initCar(c){
+  const n=+c.dataset.n, tr=c.querySelector('.track'); let i=0;
+  const set=k=>{ i=Math.max(0,Math.min(n-1,k)); tr.style.transform=`translateX(${-i*100}%)`;
+    c.querySelectorAll('.dots i').forEach((d,j)=>d.classList.toggle('on',j===i));
+    const l=c.querySelector('.arr.l'), r=c.querySelector('.arr.r'); if(l){ l.hidden=i===0; r.hidden=i===n-1; }
+    const ct=c.querySelector('.cnt'); if(ct) ct.textContent=`${i+1}/${n}`;
+    c.querySelectorAll('video').forEach(v=>v.pause()); };
+  c.querySelector('.arr.l')?.addEventListener('click',e=>{e.stopPropagation();set(i-1)});
+  c.querySelector('.arr.r')?.addEventListener('click',e=>{e.stopPropagation();set(i+1)});
+  let sx=null,sy=null;
+  c.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+  c.addEventListener('touchend',e=>{ if(sx===null) return; const dx=e.changedTouches[0].clientX-sx, dy=e.changedTouches[0].clientY-sy; if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)) set(i+(dx<0?1:-1)); sx=null; },{passive:true});
+}
+document.querySelectorAll('.car').forEach(initCar);
+
+// galerias do Facebook: lê fotos/<viatura>/01.jpg, 02.jpg, ...
+function probe(src){ return new Promise(r=>{ const im=new Image(); im.onload=()=>r(true); im.onerror=()=>r(false); im.src=src; }); }
+async function findPhotos(slug){
+  const out=[]; for(let k=1;k<=99;k++){ const s=`fotos/${slug}/${String(k).padStart(2,'0')}.jpg`; if(await probe(s)) out.push(s); else break; } return out;
+}
+async function loadGal(el){
+  el.dataset.done=1; const slug=el.dataset.slug; const ph=await findPhotos(slug);
+  if(!ph.length){ el.innerHTML=`<div class="fbempty"><b>Fotografias da viatura</b><p>Todas as fotografias enviadas pela ZS Camilo, publicadas sem edição.</p></div>`; return; }
+  const all=ph.join('|'); const n=ph.length;
+  const show=ph.slice(0,5); const cls=n===1?['big']:n===2?['half','half']:n===3?['big','half','half']:n===4?['big','third','third','third']:['half','half','third','third','third'];
+  el.innerHTML=`<div class="fbgrid">${show.map((s,i)=>`<button class="${cls[i]}" data-zoom="${all}" data-i="${i}"><img src="${s}" alt="" loading="lazy">${i===4&&n>5?`<span class="more">+${n-5}</span>`:''}</button>`).join('')}</div><div class="fbfoot">${n} fotografias · clique para ver todas</div>`;
+}
+
+// lightbox
+let lbList=[],lbI=0; const lb=document.getElementById('lb');
+function openLB(list,i){ lbList=list; lbI=i; lbShow(); lb.classList.add('on'); }
+function lbShow(){ document.getElementById('lbImg').src=lbList[lbI]; document.getElementById('lbC').textContent=`${lbI+1} / ${lbList.length}`; document.getElementById('lbL').style.visibility=lbI?'visible':'hidden'; document.getElementById('lbR').style.visibility=lbI<lbList.length-1?'visible':'hidden'; }
+function lbStep(d){ lbI=Math.max(0,Math.min(lbList.length-1,lbI+d)); lbShow(); }
+function closeLB(){ lb.classList.remove('on'); }
+document.getElementById('lbX').onclick=closeLB; document.getElementById('lbL').onclick=()=>lbStep(-1); document.getElementById('lbR').onclick=()=>lbStep(1);
+lb.addEventListener('click',e=>{ if(e.target===lb) closeLB(); });
+let lx=null; lb.addEventListener('touchstart',e=>{lx=e.touches[0].clientX},{passive:true});
+lb.addEventListener('touchend',e=>{ if(lx===null) return; const dx=e.changedTouches[0].clientX-lx; if(Math.abs(dx)>40) lbStep(dx<0?1:-1); lx=null; },{passive:true});
+
+// arrancar no diapositivo do endereço (#n)
+const h=parseInt(location.hash.slice(1)); go(isNaN(h)?0:h-1, true);
+window.addEventListener('hashchange',()=>{ const k=parseInt(location.hash.slice(1)); if(!isNaN(k)&&k-1!==cur) go(k-1,true); });
+</script>
+</body>
+</html>

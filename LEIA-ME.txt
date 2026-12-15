@@ -1,0 +1,11 @@
+COMO PÔR AS FOTOS DAS VIATURAS DO FACEBOOK
+
+1. Abra a pasta "fotos". Lá dentro há uma pasta para cada viatura (por exemplo "citroen-c3").
+2. Ponha as fotografias dessa viatura dentro da pasta dela.
+3. Mude o nome das fotografias para 01.jpg, 02.jpg, 03.jpg e por aí fora, pela ordem em que quer que apareçam.
+   A primeira (01.jpg) é a que aparece em destaque.
+4. As fotos têm de ser .jpg e os números têm de ser seguidos, sem saltar nenhum (se faltar o 05, as fotos a seguir não aparecem).
+5. Pode apagar o ficheiro "COLOCAR_FOTOS_AQUI.txt" de cada pasta.
+
+A pasta "opel-corsa-branco" já está preenchida.
+A apresentação mostra as fotos sozinha, não é preciso mexer no index.html.
